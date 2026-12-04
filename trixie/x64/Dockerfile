@@ -5,8 +5,8 @@ FROM cm2network/steamcmd:root AS build_stage
 
 LABEL maintainer="walentinlamonos@gmail.com"
 
-ENV STEAMAPPID 232250
-ENV STEAMAPP tf
+ENV STEAMAPPID 244310
+ENV STEAMAPP tfce
 ENV STEAMAPPDIR "${HOMEDIR}/${STEAMAPP}-dedicated"
 
 COPY "etc/entry.sh" "${HOMEDIR}/entry.sh"
