@@ -6,12 +6,10 @@ Derived from the [original docker repo for Team Fortress 2](https://github.com/C
 -	[`sourcemod-x64` (*trixie/x64/Dockerfile*)](https://github.com/canaric/tfce-docker/blob/master/trixie/x64/Dockerfile)
 
 # What is Team Fortress: Canaric Edition?
-A mod for Team Fortress 2, where nine distinct classes provide a broad range of tactical abilities and personalities. This mod reimagines the base game with personal direction emphasizing variety, fun, and skill.
+A mod for Team Fortress 2, where nine distinct classes provide a broad range of tactical abilities and personalities. This mod cleans up and builds on top of the gameplay and content of the base game.
 This Docker image contains the dedicated server of the game.
 
 >  [TF2 (Original Game)](https://store.steampowered.com/app/440/Team_Fortress_2/)
-
-<img src="https://1000logos.net/wp-content/uploads/2020/09/Team-Fortress-2-logo.png" alt="logo" width="300"/></img>
 
 # How to use this image
 ## Hosting a simple game server
@@ -105,11 +103,11 @@ The `tfce` images come in three flavors, each 64-bit but designed for a specific
 
 If you require SourceMod, use `tfce:sourcemod`. If you want to run a server without any plugins, `tfce:latest` is preferred.
 
-## `tf2:latest`
+## `tfce:latest`
 This is the defacto image. If you are unsure about what your needs are, you probably want to use this one. It is a bare-minimum TF2 dedicated server containing no 3rd party plugins.<br/>
 
-## `tf2:metamod`
+## `tfce:metamod`
 This is a specialized image. It contains the plugin environment [Metamod:Source](https://www.sourcemm.net) which can be found in the addons directory. You can find additional plugins [here](https://www.sourcemm.net/plugins).
 
-## `tf2:sourcemod`
+## `tfce:sourcemod`
 This is another specialized image. It contains both [Metamod:Source](https://www.sourcemm.net) and the popular server plugin [SourceMod](https://www.sourcemod.net) which can be found in the addons directory. [SourceMod](https://www.sourcemod.net) supports a wide variety of additional plugins that can be found [here](https://www.sourcemod.net/plugins.php).
